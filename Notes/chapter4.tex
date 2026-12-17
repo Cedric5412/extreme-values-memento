@@ -1,0 +1,93 @@
+\chapter{Potential role of mean state in the Rossby wave pathway}
+In this section, we explore the potential role of different December hemispheric mean states in shaping the pathway of Rossby waves emanating from the Indian Ocean. The analyses were based on composite analysis of the jet, and the total stationary wavenumber to construct different atmospheric waveguides. We also present here the result of sensitivity experiment in LBM, using those different mean states.
+\section{Properties of mean states and waveguides}
+\subsection{Case 1: AO mean states and waveguides}
+Figure \ref{Map: U200_AO} shows the $200$~hPa zonal wind during different AO phases in ERA5 and SEAS5. During AO$^+$ (AO$^-$), the subtropical jet is shifted northward (southward), which is the fingerprint of AO as a modulation of the polar vortex \citep{AO}. The southward migration during AO$^-$ is accompanied by a more zonal jet axis, with the jet extending farther eastward over the Pacific, and remaining confined within nearly the same latitudinal band over both north Pacific and Atlantic in ERA5 and SEAS5. This projects onto a weakening of the polar jet across all longitudes, resulting in easterlies between $60^\circ$N poleward and $130^\circ$--$160^\circ$E in ERA5, $60^\circ$N poleward and $120^\circ$--$180^\circ$E in SEAS5, as shown in Figure \ref{Map: U200_AO}(e,f). The linear theory described by \citep{Rossby_waves} predicts that stationary waves energy is carried by the westerly mean flow, and stops propagating as soon as the flow becomes easterly. As waves approach the zero wind line, they are refracted normally into it, with their meridional scale and group velocity vanishing. For SEAS5 particularly, this easterly reaches the same latitude even for the climatology. During AO$^+$, the poleward migration of the jet suppresses these easterlies at the exit of the polar jet, and we would, in this case, expect more energy to reach the polar waveguide.
+
+The distribution of stationary wavenumber corresponding to these jet structure is shown in Figure \ref{Map: KS_AO}. As expected, during AO$^+$, the polar waveguide does not present obstacle associated with easterlies, whereas AO$^-$ as well as SEAS5 climatological background state exhibit a barrier where $K_s$ is undefined at the exit of the polar waveguide. In addition, the subtropical waveguide becomes stronger and extended eastward following the jet extension, with stationary wavenumber $7$ reaching $140^\circ$W in ERA5 (Figure \ref{Map: KS_AO}(e)) and $160^\circ$W in SEAS5 (Figure \ref{Map: KS_AO}(f)). Therefore, we expect a difference in Rossby waves pathways over these two different background states. It is also noticed that subtropical and polar waveguides are separated by some region with $\beta_\ast<0$, in the poleward flank of the subtropical jet, where the meridional anticyclonic shear dominates over $\beta$. The extent of this region is also larger in AO$^-$ background, and narrower in AO$^+$, which is consistent with the stronger meridional shear in the jet during AO$^-$. Under the linear Rossby wave theory, such region would also prohibit meridional propagation of stationary waves. However, \citet{Gillet_2022} argued that stationary waves can overcome $\beta_\ast<0$, and reach the polar waveguide via a mid-tropospheric pathway if the barrier is confined to the upper troposphere, or by direct propagation across it where the barrier is meridionally narrow relative to the scale of the waves. Moreover, the WAF in the wave train associated with the residual IOD shown in Figure \ref{Map: Reg_IOD_Z200}(a) displays propagations across this region, at least in ERA5.
+
+\subsection{Case 2: Strong and weak North Pacific jet mean states and waveguides}
+We conducted the same composite analysis simply by taking December with strong (NPJI$^+$) and weak (NPJI$^-$) North Pacific subtropical jet. Figure \ref{Map: U200_NPJ} depicts the $200$~hPa zonal wind composited during strong and weak subtropical North Pacific jet in ERA5 and SEAS5. We observe a similarity between NPJI$^+$ and AO$^-$ background in North Pacific, as a strengthened subtropical jet is accompanied by a weakened polar jet, leading to a presence of easterly region. As in AO$^-$, this easterly region is larger in SEAS5. This implies a higher stationary wavenumber along the extended subtropical jet, and a forbidden region around $60^\circ$N and $120^\circ$E, as observed in Figure \ref{Map: KS_NPJ}(a,b).
+
+On the other hand, the weak North Pacific subtropical jet coincides with an amplified high-latitude westerlies, which has some similarities with AO$^+$. Figure \ref{Map: KS_NPJ}(c,d) indicate a weaker and shorter waveguide along the North Pacific subtropical jet. With weaker subtropical waveguide, and enhanced polar jet in the North Pacific region, it is expected that waves emitted from upstream region would reach higher latitude in this background.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{U200_AO_ERA5_SEAS5.png}
+    \caption{December $200$~hPa zonal wind composited by AO phase. Contours show the composite mean zonal wind (every $10\,\mathrm{m\,s^{-1}}$ starting from $20\,\mathrm{m\,s^{-1}}$); the thick dashed contour indicates the zero wind. Shading shows the anomaly relative to the December climatology. Columns: (a, c, e)~ERA5 and (b, d, f)~SEAS5 averaged over $25$ ensemble members. Stippling marks anomalies significant at the $95\%$ confidence level (ERA5: one-sample $t$-test over composite years; SEAS5: one-sample $t$-test over the $25$ ensemble members).}
+    \label{Map: U200_AO}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{KS_AO_ERA5_SEAS5.png}
+    \caption{December total stationary wavenumber ($K_s$) computed from climatological and AO composites $200$~hPa zonal wind. (a, c, e) correspond to ERA5 climatological, AO$^+$ and AO$^-$ $K_s$ respectively; (b, d, f) correspond to SEAS5 ensemble mean climatological, AO$^+$ and AO$^-$ $K_s$ respectively. The thickened dashed line indicates the contours where $K_s$ value becomes infinite (zero mean flow), and the hatched areas indicate regions with negative wind. The area where $\beta_\ast$ is negative are left in white.}
+    \label{Map: KS_AO}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{U200_NPJ_ERA5_SEAS5.png}
+    \caption{December $200$~hPa zonal wind composited by NPJ index. Contours show the composite mean zonal wind (every $10\,\mathrm{m\,s^{-1}}$ starting from $20\,\mathrm{m\,s^{-1}}$); the thick dashed contour indicates the zero wind. Shading shows the anomaly from the respective December climatology. Columns: (a, c)~ERA5 and (b, d)~SEAS5 averaged over $25$ ensemble members. Stippling marks anomalies significant at the $95\%$ confidence level (ERA5: one-sample $t$-test over composite years; SEAS5: one-sample $t$-test over the $25$ ensemble members).}
+    \label{Map: U200_NPJ}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{KS_NPJ_ERA5_SEAS5.png}
+    \caption{December total stationary wavenumber ($K_s$) computed from NPJ composites $200$~hPa zonal wind. (a, c) correspond to ERA5; (b, d) correspond to SEAS5 ensemble mean. The thickened dashed line indicates the contours where $K_s$ value becomes infinite (zero mean flow), and the hatched areas indicate regions with negative wind. The area where $\beta_\ast$ is negative are left in white.}
+    \label{Map: KS_NPJ}
+\end{figure}
+
+\subsection{AO- and NPJI-conditioned regressions in SEAS5}
+To test whether the influence of mean state differences is detectable in SEAS5 dataset, we conditioned the analysis on AO and NPJ phases. Because ERA5 provides too few years per AO and NPJI phase, which would not be enough for a meaningful regression analysis, we pooled all SEAS5 $25$ ensemble members to have sufficient samples in each phase. We selected member-years in each phase (AO$^+$, AO$^-$, NPJI$^+$, NPJI$^-$) and regressed the $200$~hPa geopotential height onto the RWS index within each subset.
+
+For the case of AO in Figure \ref{Map: AO_cond_RegZ200}, the difference between the regression within the two phases is not substantially evident. In the North Pacific, the ridge is shifted slightly northward over Alaska during AO$^+$, while the wave activity flux is entirely zonal during AO$^-$. Nontheless, AO$^-$ provides a better positive NAO organization over the NAE domain. The waveguide effect is much more evident in NPJI subsets given in Figure \ref{Map: NPJ_cond_RegZ200}. When the subtropical North Pacific jet is strong, the energy is zonally trapped along the jet, while during the opposite phase, the energy escapes more northward from over Japan high toward the Aleutian region. However, the strong jet phase exhibits a better positive NAO pattern over the NAE region, resembling the pattern within AO$^-$ subset.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{ao_RWS_TELECON_ENSOrem.png}
+    \caption{Regression of December $200$~hPa geopotential height onto residual RWS index fixed in December within (a) AO$^+$ and (b) AO$^-$ subsets. Arrows indicate the WAF.}
+    \label{Map: AO_cond_RegZ200}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{npj_RWS_TELECON_ENSOrem_150_210.png}
+    \caption{As in Figure \ref{Map: AO_cond_RegZ200} but within (a) NPJI$^+$ and (b) NPJI$^-$ subsets.}
+    \label{Map: NPJ_cond_RegZ200}
+\end{figure}
+
+\section{Sensitivity of the teleconnection to mean state in LBM}
+As seen in reanalysis data, IOD accounts for roughly $20\%$ of the variance of the combined NA and SEA RWSs. The remainder is mostly linked to the internal variability of the Indian Ocean rainfall that resembles to the IOD-forced rainfall pattern. To test whether these RWSs are physically robust, we computed the RWS field from the LBM outputs. As shown in Figure \ref{Map: LBM_RWS}, the LBM reproduces the emergence of these vorticity sources when forced by idealized tropospheric heating over the Indian Ocean, confirming that they are a genuine dynamical response to the heating. Because the imposed forcing does not distinguish between IOD-driven and internally-generated heating, these wave sources cannot be attributed to the IOD here. Nonetheless, the result provides evidence that the teleconnection operates through these wave sources, even though they do not constitute a source of predictability in themselves. The result does not show substantial shift in the RWs due to a change in the background mean state, except during AO$^-$, where the NA RWS is tilted southward, which is consistent with the equatorward shift of the jet over Saudi Arabia during AO$^-$.
+
+Since the same idealized forcing was applied to these mean states, any difference between the resulting linear responses in Figure \ref{Map: LBM_Z200} could be attributed to the change in the basic state. For the control simulations under December climatological basic states in ERA5 and SEAS5 (Figure \ref{Map: LBM_Z200}(a,b)), the main differences are observed in the mid-latitude jet region and the polar jet in North Pacific region. In ERA5, while the propagation is dominated by mid-latitude downstream propagation, a component along the polar waveguide is allowed. The propagation is more zonally trapped in the model, as indicated by stronger amplitudes of geopotential perturbation and more intense WAF along the subtropical jet. For SEAS5, the resemblance between the geopotential height regression onto October residual IOD in Figure \ref{Map: Reg_IOD_Z200}(b) and onto the December RWS in \ref{Map: Reg_RWS_index_Z200}(b) and response in LBM in Figure \ref{Map: LBM_Z200}(b) is striking. The teleconnection pathway in SEAS5 is likely set by a strong subtropical jet, and a poor polar waveguide for stationary Rossby waves propagation. 
+
+During AO$^+$, where the extratropical flow is entirely westerly, both ERA5 and SEAS5 support a clean propagation along the polar waveguide. However the mid-latitude component remains stronger, and the downstream NAO response is very similar to the response under climatological mean states.
+
+In AO$^-$ basic state, again ERA5 and SEAS5 exhibit similar features. Consistently with the linear Rossby wave theory, the strengthened subtropical jet during AO$^-$ channels most of the energy from South Asia to North-Eastern Pacific. In the vicinity of easterlies, it is observed that WAF, which is a proxy of the local group velocity, tends to be refracted normally onto the zero wind line. This is consistent with \citet{Rossby_waves}, because the meridional wavenumber would blow up in the vicinity of such line, and therefore the meridional wavelenth of the stationary waves and their group velocity would decay to zero. However, it is noted that AO$^-$ exhibits a sharp meridional shear in the zonal wind between the mid- and the high latitudes (shown in Figure \ref{Map: U200_AO}, and a larger $\beta_\ast<0$ region in Figure \ref{Map: KS_AO}), which is a characteristic of dynamically unstable jet \citep{Jet_stability}. During the time integration of the LBM using AO$^-$ basic states, the trough that develops over Alaska tends to extend westward reaching the easterly region, and undergoes a growth even when the forcing is no longer applied. Therefore, it is likely to be contaminated by unforced response associated with the unstable property of the AO$^-$ basic state.
+
+For the basic states with strong and weak North Pacific jet, the difference between the responses from LBM in Figure \ref{Map: LBM_Z200_NPJ} mimicks the difference between the responses under AO$^+$ and AO$^-$. The center of actions are zonally alinged with the jet axis when the latter is strong, consistently with the corresponding stationary wavenumber. While the North Pacific jet is weaker, the energy reaches higher latitudes and can propagate along the polar jet, as in AO$^+$.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{LBM_RWS.png}
+    \caption{Divergent wind (arrows) and RWS (shading) response at $200$~hPa from the LBM. Panels show the time-averaged response (day 20-30) under December basic states from ERA5 (left) and SEAS5 (right): (a, b) climatology, (c, d) AO$^+$, and (e, f) AO$^-$.}
+    \label{Map: LBM_RWS}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{LBM_Z200.png}
+    \caption{Response of geopotential height at $200$ hPa to idealized IOD forcing in the LBM. Panels show the time-averaged response (day 20-30) under December basic states from ERA5 (left) and SEAS5 (right): (a, b) climatology, (c, d) AO$^+$, and (e, f) AO$^-$. Arrows indicate the WAF computed from the streamfunction response, and the basic state wind field. Orange contours mark to the zero wind line ($\bar{U}=0$) of the corresponding basic state.}
+    \label{Map: LBM_Z200}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{LBM_Z200_NPJ.png}
+    \caption{As in Figure \ref{Map: LBM_Z200} but for NPJI mean states in ERA5 only.}
+    \label{Map: LBM_Z200_NPJ}
+\end{figure}
+

@@ -1,0 +1,103 @@
+\chapter{IOD teleconnection during early winter}\label{chap: Result_1}
+\section{Early winter response to October IOD} \label{section: IOD_RWS_reg}
+
+We first examined how well SEAS5 captures the December wave train induced by October IOD observed in ERA5 by regressing the $200$~hPa geopotential height onto the October residual IOD index, with the linearity with ENSO removed. Figure \ref{Map: Reg_IOD_Z200} reveals a striking discrepancy between the regression slopes in ERA5 and SEAS5 in terms of magnitude and the organization. In ERA5, the wave activity splits into two pathways downstream of the subtropical North Pacific jet exit: one component remains trapped along the Pacific jet waveguide, while the other propagates poleward into the polar jet. In SEAS5, the flux is weaker and largely trapped within the subtropics, with weak energy along the polar jet.
+
+The complexity of the early winter IOD-NAO teleconnection is highlighted in Figure \ref{Boxplot: IOD_ENSO}. For the total October IOD, the SEAS5 ensemble mean NAO response is about half of the observed value. When the linear relationship with ENSO is removed, the NAO response in ERA5 ($45$~m) is about five times stronger than the SEAS5 ensemble mean ($8.5$~m), a gap that is smaller than what previous studies by \citet{Nazimur} covering the period 1993-2016 obtained. For the total ENSO index, the model ensemble mean NAO response is similar to ERA5, indicating that the model captures the ENSO-NAO teleconnection when its inter-basin pathway is included. However, once the IOD pathway is linearly removed, the model does not show substantial change in the NAO response, with NAO magnitude remaining positive, whereas the observed value is of opposite sign. This indicates a degree of failure of SEAS5 in reproducing the observed teleconnection that is consistent across the whole hindcast and forecast period.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_IOD_Z200.png}
+    \caption{(a) Regression of December reanalysis (ERA5) $200$~hPa geopotential height anomalies (m) onto residual IOD SST index (east box: $10^\circ$S--$0^\circ$ and $90^\circ$--$110^\circ$E; west box: $10^\circ$S--$10^\circ$N and $50^\circ$--$70^\circ$E) fixed in October for the period 1981-2024. (b) As in (a), but for the average over the 25 ensemble members of the ECMWF reforecast dataset (SEAS5). Arrows represent wave activity fluxes (WAF) computed from Eq.\eqref{Eq: WAF}. Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_IOD_Z200}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.75\linewidth]{NAO_IOD_ENSO.png}
+    \caption{December NAO response at $200$~hPa computed from regression slope of $200$~hPa geopotential height onto IOD and ENSO indices in ERA5 and SEAS5. For SEAS5, the box shows the spread across ensemble members, and the diamond indicates the ensemble mean. IOD$^\ast_{Oct}$ indicates the October residual IOD index with its covariance with ENSO removed, and ENSO$^\ast_{Oct}$ is the residual ENSO with IOD removed.}
+    \label{Boxplot: IOD_ENSO}
+\end{figure}
+
+To analyse the December RWS associated with October IOD, we regressed the December RWS field and the irrotational wind onto the October residual IOD in ERA5 and SEAS5. Two main tropical RWSs were found to be acting as upper-tropospheric sources of vorticity anomalies. An anticyclonic RWS sits over North Africa (NA), where the divergence associated with Western Indian Ocean crosses the equatorward flank of North African jet, and a cyclonic RWS is located over South East Asia (SEA), in the equatorward flank of the subtropical Asian jet associated with the upper level convergence over the Maritime Continent (Figure \ref{Map: Reg_IOD_RWS}). Compared to ERA5, these IOD-forced RWSs are weaker in SEAS5, with NA RWS shifted eastward over the Arabian Sea. This is consistent with a weaker divergence over both Western and Eastern Indian Ocean in the model than in ERA5. It indicates that the link between October IOD and December circulation is weaker at the source itself, which is reflected in the diminished response in geopotential height in Figure \ref{Map: Reg_IOD_Z200}.
+
+Further analysis was conducted regarding the relevance of these RWSs to the teleconnection, and we defined the December RWS index as the difference between averaged values over SEA and NA. Its correlation with ENSO was removed to obtain a residual index. This residual index represents a more dynamical measure of the upper level divergence and convergence over these regions that is not linearly related to ENSO variability in December, compared to the residual IOD. However, it can only be used as a diagnostic index, and the resulting wave train would not necessarily be forced by IOD solely. We then regressed the December $200$~hPa geopotential height onto this residual RWS index. As shown in Figure \ref{Map: Reg_RWS_index_Z200}, these RWSs are associated with a wave train that is similar to observed IOD-induced wave train presented in Figure \ref{Map: Reg_IOD_Z200} (a). Although the WAFs are more zonally oriented, the response projects strongly onto the NAE sector, with a positive NAO of comparable magnitude in ERA5 and SEAS5. This indicates that a mechanism (or mechanisms) triggers a wave train originating from these regions that resembles the observed IOD teleconnection. Moreover, the similarity between the wave trains in these two datasets indicates that SEAS5 reproduces the propagation of a wave train excited from these regions, even though the IOD-forced teleconnection itself is underestimated. Therefore, SEAS5's failure is likely to lie in the underestimation of the IOD-forced part of the variability of these RWSs, as indicated in Figure \ref{Map: Reg_IOD_RWS}.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_RWS_IOD.png}
+    \caption{(a) Regression of December reanalysis (ERA5) $200$~hPa Rossby wave source (RWS) and irrotational wind onto residual IOD SST index fixed in October for the period 1981-2024. (b) As in (a), but for the average over the 25 ensemble members of the ECMWF reforecast dataset (SEAS5). Arrows denote the regression of divergent wind onto the same residual IOD index. Black rectangles indicate NA box ($18^\circ$--$36^\circ$N and $10^\circ$--$60^\circ$E) and SEA box ($18^\circ$--$36^\circ$N and $70^\circ$--$125^\circ$E). Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_IOD_RWS}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_RWS_Z200_ERA5_SEAS5.png}
+    \caption{(a) Regression of December reanalysis (ERA5) $200$-hPa geopotential height (m) onto residual RWS index (NA: $18^\circ$--$36^\circ$N and $10^\circ$--$60^\circ$E; SEA: $18^\circ$--$36^\circ$N and $70^\circ$--$125^\circ$E) fixed in December for the period 1981-2024. (b) As in (a), but for the average over the 25 ensemble members of the ECMWF reforecast dataset (SEAS5). Arrows represent wave activity fluxes (WAF) computed from Eq.\eqref{Eq: WAF}.}
+    \label{Map: Reg_RWS_index_Z200}
+\end{figure}
+
+\section{Inter-member differences in the IOD teleconnection}
+In ERA5, the correlation between the October residual IOD and the December residual RWS is $0.42$ (statistically significant), which means that October residual IOD explains roughly $20\%$ of this RWS index. We then looked at ensemble members that have significant coupling between the December RWS and October IOD (13 of 25; $r = 0.30$--$0.49$), and those with poor coupling (9 of 25; $r<0.2$). Those groups are hereafter referred to as good and bad members, respectively. The December response of the RWS to October residual IOD in these groups is shown in Figure \ref{Map: Reg_RWS_IOD_GB}. Figure \ref{Map: Reg_RWS_IOD_index_Z200} shows the wave trains associated with the December residual RWS index, and the wave trains associated with October residual IOD within good and bad members. The striking feature is that wave trains resulting from the December RWS are indistinguishable between good and bad members, as seen in Figure \ref{Map: Reg_RWS_IOD_index_Z200} (a, b). This demonstrates the robustness of the wave train originating from these sources across members, regardless of whether the RWS is forced by the preceding October IOD. However, for the case of the wave trains associated with October IOD, there is a clear difference between good and bad ensemble members (Figure \ref{Map: Reg_RWS_IOD_index_Z200} (c, d)). In good ensemble members, the wave train is similar to that of the RWS, but with weaker amplitude, consistent with the IOD accounting for only a fraction of the RWS variance. When a realization does not capture this link between October IOD and December RWS, the response to IOD is poorly organized and projects onto opposite NAO sign compared to the observation.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_RWS_IOD_GB.png}
+    \caption{Regression of December $200$~hPa RWS (shading) and irrotational wind (arrows) onto October residual IOD SST index in SEAS5 good ensemble members (a) and bad ensemble members (b). Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_RWS_IOD_GB}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{RegZ200_RWS_IOD.png}
+    \caption{Regression of December geopotential height onto December residual RWS index (a,b), and October residual IOD SST index (c,d), averaged over good ensemble members (a,c) and bad ensemble members (b,d). Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_RWS_IOD_index_Z200}
+\end{figure}
+
+% \textcolor{orange}{START HERE TOMORROW}
+Given that the wave train from these RWSs is common to both groups, the difference likely lies in how the December RWSs themselves are generated. We then regress the December rainfall onto the December residual RWS index, keeping these groups separated. In the result shown in Figure \ref{Map: Reg_RWS_index_Precip}, it is clear that these RWSs are linked to a rainfall dipole pattern dominated by the EIO region. The rainfall dipole is essentially the same in good and bad members, indicating that the precipitation-RWS pathway does not distinguish the two groups either, consistent with the fact that the wavetrain associated with the RWS are essentially the same across members. This would also mean that October IOD has to force similar rainfall pattern in December in order to generate strong RWS in SEA and NA.
+
+Therefore, we investigated whether the difference lies in their December rainfall response to the October resisual IOD. As shown in \ref{Map: Reg_IOD_index_Precip}, while ERA5 shows a pattern similar to the one associated with the RWS, SEAS5 underestimates the December rainfall response to the preceding October IOD, especially north of the equator in the EIO region. We observe a difference between the good and bad members mainly in that region, where good members display a weak rainfall suppression, whereas bad ensemble members exhibit the wrong sign in the precipitation response (see Figure \ref{Boxplot: Reg_IOD_index_Prec}(b)). Although samall, this difference might be enough to explain the weakness of the SEA and NA RWS response in these members, as positive rainfall response in the northern EIO region would prohibit upper level convergence that can reach the Asian subtropical jet. This suggests that getting the correct rainfall response in this region is crucial in exciting Rossby waves.
+
+To further investigate whether a difference in the rainfall response to October IOD is already present in November, we regressed the November rainfall and Rossby sources onto the October residual IOD index. As shown in Figure \ref{Map: Reg_IOD_index_Precip_Nov}, the November rainfall response does not show a clear difference between these two groups. The consistent feature is that ERA5 shows a weaker rainfall suppression over northern EIO, while SEAS5 shows a wrong sign. This leads to a weaker Rossby wave sources in November than in December in both ERA5 and SEAS5 (see Figure \ref{Boxplot: Reg_IOD_index_Prec}).
+
+This raises the question about the driver of the rainfall dipole associated with these RWSs, especially in members where IOD plays non-significant role. Figure \ref{Map: Reg_RWS_index_SST} shows the correlation map between October SST and December residual RWS index. In ERA5, the result exhibits a dipole pattern over the Indian Ocean basin, which explains the correlation between the indices. However, it is also noted that pattern is mostly dominated by Eastern side where correlations are significant. For SEAS5 bad members, no significant SST signal is present, yet these members produce the same rainfall pattern and the same wave train. This indicates that their RWS are likely to be generated by internal rainfall variability alone.
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_Precip_RWS.png}
+    \caption{Regression of December precipitation onto residual RWS index (SEA: $18^\circ$--$36^\circ$N and $10^\circ$--$60^\circ$E; NA: $18^\circ$--$36^\circ$N and $70^\circ$--$125^\circ$E) fixed in December for the period 1981-2024. (a) for ERA5; (b) for SEAS5, averaged over the 25 ensemble members; (c) and (d) correspond to the average over good and bad ensemble members, respectively. Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_RWS_index_Precip}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_Precip_IOD_Dec.png}
+    \caption{Regression of December precipitation onto October residual IOD SST index: (a) for ERA5; (b) for SEAS5, averaged over the 25 ensemble members; (c) and (d) correspond to the average over good and bad ensemble members, respectively. Red boxes indicate the WCIO ($10^\circ$S--$10^\circ$N and $40^\circ$--$80^\circ$E) and EIO ($0^\circ$--$20^\circ$N and $80^\circ$--$120^\circ$E). Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_IOD_index_Precip}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Reg_Precip_IOD_Nov.png}
+    \caption{As in Figure \ref{Map: Reg_IOD_index_Precip}, but for November precipitation.}
+    \label{Map: Reg_IOD_index_Precip_Nov}
+\end{figure}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{RWS_Precip_good_vs_bad_DecNov.png}
+    \caption{(a) November and December SEA and NA RWS response to October residual IOD in ERA5, and SEAS5 good and bad ensemble members; (b) as in (a) but for WCIO and EIO rainfall.}
+    \label{Boxplot: Reg_IOD_index_Prec}
+\end{figure}
+
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\linewidth]{RegSST_RWS.png}
+    \caption{Correlation of October SST onto residual RWS index (SEA: $18^\circ$--$36^\circ$N and $10^\circ$--$60^\circ$E; NA: $18^\circ$--$36^\circ$N and $70^\circ$--$125^\circ$E) fixed in December for the period 1981-2024. (a) for ERA5; (b) for SEAS5, averaged over the 25 ensemble members; (c) and (d) correspond to the average over good and bad ensemble members, respectively. Stippling indicates significance at 95\% confidence level.}
+    \label{Map: Reg_RWS_index_SST}
+\end{figure}
+
+

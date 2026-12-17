@@ -1,0 +1,303 @@
+\chapter{Introduction}
+I wrote this note to serve as a mememto for myself as I am starting to get intersted in the field of extreme events in climate science. 
+
+\section{The GEV distribution}
+The GEV distribution arises as the limiting distribution of the maximum of series of iid observations. The CDF of the GEV is given by : 
+
+\begin{equation}
+    F(x; \mu, \sigma, \gamma) = 
+    \begin{cases}
+        \exp\left\{-\left[1 + \dfrac{\gamma (x- \mu)}{\sigma} \right] ^{-1/\gamma}\right\}, & \text{for } 1 + \dfrac{\gamma (x- \mu)}{\sigma} > 0, \\
+        \exp\left\{-\exp\left\{-\dfrac{(x - \mu)}{\sigma} \right\} \right\}, & \text{for } \gamma = 0, \\
+    \end{cases} \label{Eq:cdfGEV}
+\end{equation}
+
+Here $\mu \quad, \sigma$ and $\gamma$ are the location , scale and the shape parameters respectively. 
+
+The shape parrameter $\gamma$ is of great importance because it determines the tail behavior of the distribution. The GEV distribution can be classified into three types based on the value of $\gamma$:
+\begin{itemize}
+    \item Type I (Gumbel): $\gamma = 0$, which has an exponential tail (see the limiting case in Eq \eqref{Eq:cdfGEV}).
+    \item Type II (Fréchet): $\gamma > 0$, which has a heavy tail.
+    \item Type III (Weibull): $\gamma < 0$, which has a bounded tail.
+\end{itemize}
+
+The quantile function of the GEV distribution is used to determine the return levels of extreme events, which is given by:
+
+\begin{equation}
+    F^{-1}(1-p; \mu, \sigma, \gamma) = 
+    \begin{cases}
+        \mu + \dfrac{\sigma}{\gamma} \left[(-\log(1-p))^{-\gamma} - 1\right], & \text{for } \gamma \neq 0, \\
+        \mu - \sigma \log(-\log (1-p)), & \text{for } \gamma = 0.\\ 
+    \end{cases} \label{Eq:quantileGEV}
+\end{equation}
+
+For example, if the GEV distribution is fitted to annual maxima setting $p = 1/T$ gives the $T$-year return level. This corresponds to a level that has a probability of $1/T$ of being exceeded by the annual maximum in any given year, under stationarity.
+
+\section{Statistical properties of climate variables}
+Several studies have found evidence that the distributions of hydrological variables, such as rainfall and streamflow, are heavy tailed (at a given location). The way people obtained this evidence is by fitting the GEV distributions to the data, obtaining the estimate of the shape parameter $\gamma$ testing whether it is different from zero ($H_0$: $\gamma = 0$), using the LRT. \textcolor{brown}{Given the relationship between rainfall and runoff, the extent to which that heavy tail of streamflow is inherited from rainfall is an interesting open question.} 
+
+Climate/hydrological variables also exhibits periodic behavior on diurnal and annual (seasonal) time scales. If we deal with block maxima, we do need to model these properties explicitly. But sometimes it is preferred to use the peaks over threshold (POT) method, which allows us to use more data and hence obtain obtain additional information about the tail behavior of the distribution. Using this approach, we can find annual cycles in the location and the scale parameters of the GEV disribution (the shape parameter is usually assumed to be constant). 
+
+Another important property of climate variables is that they are both spatially and temporally correlated, so do their extremes. Block maxima are usually reasonably independent in time, but POT method requires us to proceed with caution. One approach that people have used is to decluster the data, which means that we only keep the largest value in a cluster of exceedances. The issue of spatial dependence will be addressed later on in this note. 
+
+\section{Poisson-GP model}
+\subsection{Model formulation}
+The POT approach is based on the Pickands--Balkema--de Haan theorem, which states that for a large class of underlying distributions, the conditional distribution of excesses over a sufficiently high threshold can be approximated by the Generalized Pareto (GP) distribution. The CDF of the GP 
+distribution is given by:
+
+\begin{equation}
+    F(y; \sigma_u, \gamma) =
+    \begin{cases}
+        1 - \left(1 + \dfrac{\gamma y}{\sigma_u}
+        \right)^{-1/\gamma},
+        & \gamma \neq 0, \\[6pt]
+        1 - \exp\left\{-\dfrac{y}{\sigma_u}\right\},
+        & \gamma = 0.
+    \end{cases}
+    \label{Eq:cdfGP}
+\end{equation}
+
+where $\sigma_u > 0$ and $\gamma$ are the scale and shape parameters respectively. The support is $y \geq 0$ for $\gamma \geq 0$, and $0 \leq y \leq -\sigma_u/\gamma$ for $\gamma < 0$, with the CDF defined by continuity at the upper endpoint.
+
+The GP distribution is closely related to the GEV distribution, as they share the same shape parameter $\gamma$ for the same underlying distribution. 
+
+Let $X_1, X_2, \ldots, X_n$ be iid random variables, and suppose we are interested in studying the extremes of this series. Consider a high threshold $u$, and let $N_u$ be the number of exceedances over this threshold.
+
+We can express $N_u$ as
+\begin{equation}
+    N_u = \sum_{i=1}^{n} \mathbb{I}(X_i > u).
+\end{equation}
+
+Since the observations are iid, we have
+
+\begin{equation}
+    N_u \sim \text{Binomial}(n, p_u),
+\end{equation}
+
+where $p_u = P(X > u)$. For a sufficiently high threshold (small $p_u$) and a large number of observations, the binomial distribution can be approximated by a Poisson distribution with rate $\lambda_u = np_u$.
+
+The Poisson-GP model therefore consists of two components:
+\begin{enumerate}
+    \item The number of exceedances $N_u$ is modeled by a Poisson distribution with mean $\lambda_u = nP(X > u)$.
+    \item The magnitudes of the excesses over the threshold are modeled by a GP distribution.
+\end{enumerate}
+
+Let $i_1, \ldots, i_{N_u}$ denote the indices of the observations exceeding the threshold $u$, and define $Y_j = X_{i_j} - u$.
+
+Mathematically, the Poisson-GP model can be expressed as
+\begin{equation}
+    N_u \sim \text{Poisson}(\lambda_u),
+\end{equation}
+
+and, conditional on $N_u = k$,
+
+\begin{equation}
+    Y_1, \ldots, Y_k
+    \overset{\text{iid}}{\sim}
+    \text{GP}(\sigma_u, \gamma).
+\end{equation}
+
+Mathematically, we can express the Poisson-GP model as follows:
+\begin{equation}
+    N_u \sim \text{Poisson}(\lambda_u), \quad Y_i | (X_i > u) \sim \text{GP}(\sigma, \gamma), \quad i = 1, 2, \ldots, N_u.
+\end{equation} 
+
+\subsection{Relationship with the GEV distribution}
+It is not difficult to show that the relationship between the GEV and Poisson-GP distributions is given by:
+\begin{subequations}\label{Eq:relatPGP_GEV}
+    \begin{align}
+        \lambda_u &= \left(1 + \dfrac{\gamma(u-\mu)}
+        {\sigma}\right)^{-1/\gamma}
+        \label{Eq:lambda_u}\\
+        \sigma_u &= \sigma + \gamma(u-\mu)
+        \label{Eq:sigma_u}
+    \end{align}
+\end{subequations}
+
+To prove the relationship in Eq \eqref{Eq:lambda_u} and \eqref{Eq:sigma_u}, we can use the fact that the GEV distribution is the limiting distribution of the maximum of a series of iid observations. Let $M_n = \max(X_1, X_2, \ldots, X_n)$ denote the maximum of $n$ iid observations. Then, for a sufficiently high threshold $u$, we have:
+
+\begin{equation}
+    P(M_n \leq u) = P(X_1 \leq u, X_2 \leq u, \ldots, X_n \leq u) = [P(X \leq u)]^n.
+\end{equation}
+
+This event is equivalent to the event that there are no exceedances over the threshold $u$, i.e., $N_u = 0$. Therefore, we can write:
+\begin{equation}
+    P(M_n \leq u) = P(N_u = 0) = e^{-\lambda_u}.
+\end{equation}
+
+Identifying this with \eqref{Eq:cdfGEV}, \eqref{Eq:lambda_u} is straightforward. To prove \eqref{Eq:sigma_u}, we can use the fact that the GP distribution is the limiting distribution of the excesses over a high threshold. Let $Y = X - u$ denote the excess over the threshold $u$. Then, for a sufficiently high threshold $u$, we have:
+\begin{align*}
+    P(Y \geq y | X > u) &= \dfrac{P(X \geq u + y)}{P(X > u)} \\
+    &= \dfrac{\lambda_{u+y}}{\lambda_{u}}\\
+    &= \dfrac{\left(1 + \dfrac{\gamma(u+y-\mu)}{\sigma}\right)^{-1/\gamma}}{\left(1 + \dfrac{\gamma(u-\mu)}{\sigma}\right)^{-1/\gamma}}\\
+    &= \left(1 + \dfrac{y \dfrac{\gamma}{\sigma}}{1+\dfrac{\gamma(u-\mu)}{\sigma}}\right)^{-1/\gamma}\\
+    &= \left(1 + \dfrac{y \gamma}{\sigma + \gamma(u-\mu)}\right)^{-1/\gamma}.
+\end{align*}
+
+This the survival function of the GP distribution with scale parameter $\sigma_u = \sigma + \gamma(u-\mu)$ and shape parameter $\gamma$. This completes the proof of the relationship between the GEV and Poisson-GP distributions. \textcolor{brown}{This relationship is important because it allows us to estimate the parameters of the GEV distribution from the parameters of the Poisson-GP model, and vice versa.} 
+
+
+\subsection{Return levels under the Poisson-GP model}
+
+As in the case of the GEV distribution, we can use the Poisson-GP model to determine the return levels of extreme events. Let $M$ denote the annual maximum of the variable $X$. The $T$-year return level, denoted by $z_T$, is defined as the level that has a probability of $1/T$ of being exceeded by the annual maximum in any given year, i.e.,
+
+\begin{equation}
+    P(M \leq z_T) = 1 - \frac{1}{T}.
+    \label{Eq:return_lev}
+\end{equation}
+
+Consider a sufficiently high threshold $u$ and suppose that $z_T > u$. Let $\lambda_u$ and $\lambda_{z_T}$ denote the expected annual numbers of exceedances over the thresholds $u$ and $z_T$, respectively.
+
+From the definition of the Poisson parameter, we have
+\begin{align*}
+    \lambda_{z_T}
+    &= nP(X > z_T) \\
+    &= nP(X > u)P(X > z_T \mid X > u) \\
+    &= \lambda_u P(X-u > z_T-u \mid X > u).
+\end{align*}
+
+Using the survival function of the GP distribution, we obtain under the Poisson-GP model,
+\begin{equation}
+    \lambda_{z_T}
+    = \lambda_u \left(1 + 
+    \frac{\gamma(z_T-u)}{\sigma_u}\right)^{-1/\gamma}.
+    \label{Eq:lambda_return}
+\end{equation}
+
+The event that the annual maximum does not exceed $z_T$ is equivalent to the event that there are no exceedances over $z_T$ during the year. Therefore, under the Poisson model,
+
+\begin{equation}
+    P(M \leq z_T) = P(N_{z_T}=0) = e^{-\lambda_{z_T}}.
+\end{equation}
+
+Using Eq \eqref{Eq:return_lev}, we have
+
+\begin{align*}
+    e^{-\lambda_{z_T}} &= 1-\frac{1}{T}, \\
+    \lambda_{z_T} &= -\log\left(1-\frac{1}{T}\right).
+\end{align*}
+
+Substituting Eq.~\eqref{Eq:lambda_return} into the above expression gives
+
+\begin{equation}
+    \lambda_u \left(1 + 
+    \frac{\gamma(z_T-u)}{\sigma_u}\right)^{-1/\gamma}
+    = -\log\left(1-\frac{1}{T}\right).
+\end{equation}
+
+Solving for $z_T$, we obtain the $T$-year return level 
+under the Poisson-GP model:
+
+\begin{equation}
+    z_T =
+    \begin{cases}
+        u + \dfrac{\sigma_u}{\gamma}
+        \left[
+        \left(\dfrac{-\log(1-1/T)}{\lambda_u}\right)
+        ^{-\gamma}-1
+        \right], & \gamma \neq 0, \\[10pt]
+        u-\sigma_u\log
+        \left(\dfrac{-\log(1-1/T)}{\lambda_u}\right),
+        & \gamma = 0.
+    \end{cases}
+    \label{Eq:return_level_PGP}
+\end{equation}
+
+Another interesting property of the Poisson-GP model is that it gives the same theoretical return levels as the GEV distribution when the parameters of the two models are related through Eq.~\eqref{Eq:relatPGP_GEV}.
+
+To show this, let $a_T = -\log(1-1/T)$. For $\gamma \neq 0$, Eq.~\eqref{Eq:return_level_PGP} 
+can be rewritten as
+
+\begin{equation}
+    z_T = u + \frac{\sigma_u}{\gamma}
+    \left[a_T^{-\gamma}\lambda_u^\gamma-1\right] \label{Eq: return_lev_simplified}
+\end{equation}
+
+From Eq.~\eqref{Eq:lambda_u} and 
+Eq.~\eqref{Eq:sigma_u}, we have
+
+\begin{align*}
+    \lambda_u^\gamma
+    &= \left(1+\frac{\gamma(u-\mu)}{\sigma}\right)^{-1}\\
+    &= \frac{\sigma}{\sigma+\gamma(u-\mu)}\\
+    &= \frac{\sigma}{\sigma_u}.
+\end{align*}
+
+Substituting this expression into Eq.~\eqref{Eq: return_lev_simplified} gives
+
+\begin{align*}
+    z_T
+    &= u + \frac{\sigma_u}{\gamma}
+    \left[a_T^{-\gamma}\frac{\sigma}{\sigma_u}-1\right]\\
+    &= u + \frac{\sigma}{\gamma}a_T^{-\gamma}
+    - \frac{\sigma_u}{\gamma}\\
+    &= u + \frac{\sigma}{\gamma}a_T^{-\gamma}
+    - \frac{\sigma+\gamma(u-\mu)}{\gamma}\\
+    &= \mu + \frac{\sigma}{\gamma}
+    \left[a_T^{-\gamma}-1\right].
+\end{align*}
+
+Replacing $a_T$ with its original expression, we obtain
+
+\begin{equation}
+    z_T = \mu + \frac{\sigma}{\gamma}
+    \left[
+    \left(-\log(1-1/T)\right)^{-\gamma}-1
+    \right].
+\end{equation}
+
+This is exactly the return level obtained from the quantile function of the GEV distribution in Eq.~\eqref{Eq:quantileGEV}. The equivalence for $\gamma=0$ follows by continuity.
+
+\textcolor{brown}{An interesting implication of this result is that the theoretical return level does not depend on the choice of the threshold $u$, provided that the chosen $u$ is sufficiently high, the return level lies above it (we need $z_T > u$), and the model assumptions hold. In practice, however, the estimated return levels may depend on the choice of threshold due to sampling variability and the approximation involved in the GP model (the independence may not always be well satisfied).}
+
+
+\subsection{Likelihood and parameter estimation}
+Consider a series of iid observations $X_1, X_2, \ldots, X_n$ and a sufficiently high threshold $u$. Let $N_u$ denote the number of exceedances over the threshold $u$, and let $y_1, \ldots, y_k$ denote the observed excesses, where $k$ is the observed value of $N_u$. The likelihood function for the Poisson-GP model can be expressed as:
+
+\begin{equation}
+    L(\lambda_u, \sigma_u, \gamma) 
+    = P(N_u = k) \prod_{j=1}^{k} f(y_j; \sigma_u, \gamma),
+\end{equation}
+
+where $k$ is the observed number of exceedances, and $f(y_i; \sigma_u, \gamma)$ is the probability density function associated with the GP CDF given in Eq.~\eqref{Eq:cdfGP}. Using the Poisson pmf, we have:
+
+\begin{align*}
+    L(\lambda_u, \sigma_u, \gamma) 
+    &= \frac{e^{-\lambda_u}\lambda_u^k}{k!} \prod_{j=1}^{k} f(y_j; \sigma_u, \gamma) \\ & = L_1(\lambda_u) L_2(\sigma_u, \gamma),
+\end{align*}
+
+Taking the logarithm of the likelihood function, we obtain the log-likelihood function:
+
+\begin{equation}
+    \ell(\lambda_u, \sigma_u, \gamma) 
+    = -\lambda_u + k\log(\lambda_u) - \log(k!) + \sum_{j=1}^{k} \log f(y_j; \sigma_u, \gamma) = \ell_1(\lambda_u) + \ell_2(\sigma_u, \gamma).
+\end{equation}
+
+The MLE of $\lambda_u$ can be obtained by maximizing $\ell_1(\lambda_u)$, which gives:
+
+\begin{equation}
+    \hat \lambda_u = k.
+\end{equation}
+
+The MLE of the mean number of exceedances $\lambda_u$ is simply the observed number of exceedances $k$ over the observational period. Note that this is the expected number of exceedance over the entire period and if the observation period consists of $m$ years, the estimated annual exceedance rate is $\hat r_u = k/m$.
+
+Then the MLEs for the GP parameters $\sigma_u$ and $\gamma$ can be obtained by maximizing $\ell_2(\sigma_u, \gamma)$, which is equivalent to fitting a GP distribution to the observed excesses $y_1, \ldots, y_k$, where 
+
+\begin{equation}
+    \ell_2(\sigma_u,\gamma)
+    = -k\log(\sigma_u)
+    - \left(1+\frac{1}{\gamma}\right)
+    \sum_{j=1}^{k}
+    \log\left(1+\frac{\gamma y_j}{\sigma_u}\right).
+    \label{Eq:loglikelihoodGP}
+\end{equation}
+
+The MLEs of $\sigma_u$ and $\gamma$ does not have closed form expressions in general, and numerical optimization methods are typically used to obtain the estimates. However, if the shape parameter $\gamma = 0$, we can obtain the MLE of $\sigma_u$ (this is the case where the GP distribution reduces to the exponential distribution). 
+
+\section{Point process approach}
+    \subsection{Introduction to point processes}
+    \subsection{Poisson point processes}
+    \subsection{Intensity functions and intensity measures}
+    \subsection{Point process representation of extremes}
+    \subsection{Likelihood formulation}
+    \subsection{Nonstationary extreme value models}
