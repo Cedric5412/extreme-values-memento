@@ -1,5 +1,5 @@
 \chapter{Introduction}
-I wrote this note to serve as a mememto for myself as I am starting to get intersted in the field of extreme events in climate science. 
+I wrote this note to serve as a memento for myself as I am starting to get intersted in the field of extreme events in climate science. 
 
 \section{The GEV distribution}
 The GEV distribution arises as the limiting distribution of the maximum of series of iid observations. The CDF of the GEV is given by : 
@@ -279,7 +279,7 @@ The MLE of $\lambda_u$ can be obtained by maximizing $\ell_1(\lambda_u)$, which 
     \hat \lambda_u = k.
 \end{equation}
 
-The MLE of the mean number of exceedances $\lambda_u$ is simply the observed number of exceedances $k$ over the observational period. Note that this is the expected number of exceedance over the entire period and if the observation period consists of $m$ years, the estimated annual exceedance rate is $\hat r_u = k/m$.
+The MLE of the mean number of exceedances $\lambda_u$ is simply the observed number of exceedances $k$ over the observational period. Note that this is the expected number of exceedance over the entire period and if the observation period consists of $m$ years, the estimated annual exceedance rate is $\hat r_u = k/m$. It is straightforward to show that $\hat \lambda_u$ is an unbiased estimator for $\lambda_u$. 
 
 Then the MLEs for the GP parameters $\sigma_u$ and $\gamma$ can be obtained by maximizing $\ell_2(\sigma_u, \gamma)$, which is equivalent to fitting a GP distribution to the observed excesses $y_1, \ldots, y_k$, where 
 
@@ -292,7 +292,24 @@ Then the MLEs for the GP parameters $\sigma_u$ and $\gamma$ can be obtained by m
     \label{Eq:loglikelihoodGP}
 \end{equation}
 
-The MLEs of $\sigma_u$ and $\gamma$ does not have closed form expressions in general, and numerical optimization methods are typically used to obtain the estimates. However, if the shape parameter $\gamma = 0$, we can obtain the MLE of $\sigma_u$ (this is the case where the GP distribution reduces to the exponential distribution). 
+The MLEs of $\sigma_u$ and $\gamma$ does not have closed form expressions in general, and numerical optimization methods are typically used to obtain the estimates. However, if the shape parameter $\gamma = 0$, we can obtain the MLE of $\sigma_u$ (this is the case where the GP distribution reduces to the exponential distribution). In general, $\hat \sigma_u$ and $\hat \gamma$ are not unbiased. 
+
+\subsection{Simulation with R}
+To have a better visual feeling of the Poisson-GP model, we conducted a small simulation study using R. We generated 1000 of 40-year series of iid observations from the Poisson-GP model with the following true parameters: $u = 50$, $r_u = 5$, $\sigma_u = 20$, and $\gamma = 0.2$. For each simulated series, we estimated the parameters of the Poisson-GP model using MLE and computed the return levels for return periods of 2, 5, 10, 20, 50, 100, 200, and 500 years. We then compared the estimated return levels with the true return levels obtained from the true parameters. The results of the simulation study are presented in Figure \ref{fig:simulation_results}.
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{GP_parameter_estimates.pdf}
+    \caption{MLE estimates for the GP parameters ($\hat r_u$, $\hat \sigma_u$, $\hat\gamma$). The simulation was conducted with true parameters $u = 50$, $r_u = 5$, $\sigma_u = 20$, and $\gamma = 0.2$.}
+    \label{fig:simulation_results}
+\end{figure}
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{GP_return_levels_simulation.pdf}
+    \caption{Simulation results comparing estimated return levels with true return levels for return periods of 2, 5, 10, 20, 50, 100, 200, and 500 years. The grey shading indicates $2.5\%$ and $97.5\%$ percentiles of the empirical distribution of the 1000 estimates for each return level. The simulation was conducted with true parameters $u = 50$, $r_u = 5$, $\sigma_u = 20$, and $\gamma = 0.2$.}
+    \label{fig:simulation_return_levels}
+\end{figure}
 
 \section{Point process approach}
     \subsection{Introduction to point processes}

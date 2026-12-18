@@ -6,16 +6,16 @@ set.seed(123)
 # 1. True parameters
 #--------------------------------------------------
 
-u <- 50
-r_u <- 5
-sigma_u <- 20
-gamma <- 0.2
-m <- 40
+u <- 50        # threshold
+r_u <- 5       # exceedance rate (per year)
+sigma_u <- 20  # scale parameter of GP distribution
+gamma <- 0.2   # shape parameter of GP distribution
+m <- 40        # 40 years of observations
 
-B <- 1000
+B <- 1000      # number of repetitions for simulation
 
+# Return periods for which to estimate return levels 
 T <- c(2, 5, 10, 20, 50, 100, 200, 500)
-
 
 #--------------------------------------------------
 # 2. Negative log-likelihood of GP
@@ -54,7 +54,7 @@ neg.l2_sigma_gamma <- function(par, yj){
 find_mle <- function(yj){
   
   optim(
-    par = c(mean(yj), 0.1), # start value
+    par = c(mean(yj), 0.1), # start values for sigma_u and gamma
     fn = neg.l2_sigma_gamma,
     yj = yj,
     method = "Nelder-Mead"

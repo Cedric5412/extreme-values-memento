@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.1)  16 DEC 2026 21:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.1)  17 DEC 2026 23:22
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -875,32 +875,47 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 l.40 
       [1
 
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}] [2] [3] [4] [5] [6]) (./master-document.bbl [7]
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}] [2] [3] [4] [5] [6]
+<Plots/GP_parameter_estimates.pdf, id=140, 722.7pt x 289.08pt>
+File: Plots/GP_parameter_estimates.pdf Graphic file (type pdf)
+<use Plots/GP_parameter_estimates.pdf>
+Package pdftex.def Info: Plots/GP_parameter_estimates.pdf  used on input line 302.
+(pdftex.def)             Requested size: 375.80542pt x 150.32245pt.
+<Plots/GP_return_levels_simulation.pdf, id=141, 578.16pt x 361.35pt>
+File: Plots/GP_return_levels_simulation.pdf Graphic file (type pdf)
+<use Plots/GP_return_levels_simulation.pdf>
+Package pdftex.def Info: Plots/GP_return_levels_simulation.pdf  used on input line 309.
+(pdftex.def)             Requested size: 375.80542pt x 234.87471pt.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+) (./master-document.bbl [7 <./Plots/GP_parameter_estimates.pdf>] [8 <./Plots/GP_return_levels_simulation.pdf>]
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10.95> not available
 (Font)              Font shape `T1/lmss/m/sl' tried instead on input line 11.
- [8
+ [9
 
-]) [9] (./master-document.aux)
+]) [10] (./master-document.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `master-document.out' has not changed.
-(rerunfilecheck)             Checksum: 4F124C667FCFDE334230849E78AC54C0;945.
+(rerunfilecheck)             Checksum: B76D5D67FFDA2F939F7DE04C6C0234B9;945.
  ) 
 Here is how much of TeX's memory you used:
- 29126 strings out of 476106
- 582674 string characters out of 5793934
+ 29158 strings out of 476106
+ 583714 string characters out of 5793934
  1939975 words of memory out of 5000000
- 50568 multiletter control sequences out of 15000+600000
+ 50596 multiletter control sequences out of 15000+600000
  615118 words of font info for 78 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 90i,12n,93p,697b,1084s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,12n,93p,804b,1084s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmss10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss12.pfb></usr/share/texmf/fonts/type1/public/lm/lmss17.pfb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on master-document.pdf (11 pages, 290811 bytes).
+Output written on master-document.pdf (12 pages, 304063 bytes).
 PDF statistics:
- 306 PDF objects out of 1000 (max. 8388607)
- 255 compressed objects within 3 object streams
- 75 named destinations out of 1000 (max. 500000)
- 66 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 327 PDF objects out of 1000 (max. 8388607)
+ 271 compressed objects within 3 object streams
+ 79 named destinations out of 1000 (max. 500000)
+ 76 words of extra memory for PDF output out of 10000 (max. 10000000)
 

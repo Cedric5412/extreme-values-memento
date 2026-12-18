@@ -395,6 +395,14 @@ INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc
 INPUT /usr/share/texmf/fonts/tfm/public/lm/ec-lmssbx10.tfm
+INPUT ./Plots/GP_parameter_estimates.pdf
+INPUT ./Plots/GP_parameter_estimates.pdf
+INPUT ./Plots/GP_parameter_estimates.pdf
+INPUT ./Plots/GP_parameter_estimates.pdf
+INPUT ./Plots/GP_return_levels_simulation.pdf
+INPUT ./Plots/GP_return_levels_simulation.pdf
+INPUT ./Plots/GP_return_levels_simulation.pdf
+INPUT ./Plots/GP_return_levels_simulation.pdf
 INPUT ./master-document.bbl
 INPUT ./master-document.bbl
 INPUT master-document.bbl
