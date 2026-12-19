@@ -312,9 +312,88 @@ To have a better visual feeling of the Poisson-GP model, we conducted a small si
 \end{figure}
 
 \section{Point process approach}
-    \subsection{Introduction to point processes}
-    \subsection{Poisson point processes}
-    \subsection{Intensity functions and intensity measures}
-    \subsection{Point process representation of extremes}
-    \subsection{Likelihood formulation}
-    \subsection{Nonstationary extreme value models}
+In statistics of extremes, point process approach conists in generalizing the Poisson-GP model and representing the two components (the occurence of exceedances and the excesses over a high threshold) jointly as a two dimensional nonhomogeneous Poisson process (dimensions are time of occurence and the excess magnitudes). In this section, we will dive into the concept of point process representation.
+
+\subsection{Definition}
+Let $S$ denote the space in which events occurs. A point process is a random collection of points/events in $S$. Mathematically, we can represent a point process as 
+\begin{equation}
+    \Phi = \{Z_1, Z_2, \cdots\}\quad ,
+\end{equation}
+
+where $Z_i \in S$. However it is preferred to represent point process using indicator function that serves as a random counting measure. For a measurable set $A \subseteq S$, define
+
+\begin{equation}
+    N(A) = \sum_{i} \mathbb{I}(Z_i \in A)
+\end{equation}
+
+In other words, $N(A)$ counts the number of points falling in the region $A$. In the Poisson-GP model,  we made use of this representation when we defined $N_u=\sum_{i=1}^{n}\mathbb I(X_i>u)$. Now suppose we retain the occurrence times of the extremes and represent each event as a pair $Z_i = (t_i, x_i)$ in the obervation space $S=[0, m] \times (u, \infty)$. Therefore $N(A) =N_u$. So the POisson-GP model is just a special case of a more general point process representation.
+
+\subsection{Intensity measure and intensity function}
+In Poisson-GP model, expected number of exceedances was set to be constant ($N_u \sim Poi(\lambda_u$)). A more general representation for this is called \textcolor{brown}{intensity measure}, defined by 
+
+\begin{equation}
+    \Lambda(A) = E[N(A)].
+\end{equation}
+
+While $N(A)$ gives the random number of events occuring in the region $A$, $\Lambda(A)$ gives the expected number of events occuring inside that same region.
+
+If the intensity measure admits a density, we can write
+
+\begin{equation}
+    \Lambda(A) = \int_A \lambda(s) \, ds,
+\end{equation}
+
+where $\lambda(s)$ is referred to as the intensity function of the point process.
+
+For a temporal point process, the intensity function $\lambda(t)$ describes the local expected rate of occurrence of events around time $t$. More formally, it can be expressed as
+
+\begin{equation}
+    \lambda(t) = \lim_{\Delta t \to 0^+}
+    \frac{E[N((t,t+\Delta t])]}{\Delta t},
+\end{equation}
+
+provided that the limit exists.
+
+If we are interested in the expected number of events occurring between times $a$ and $b$, we have
+
+\begin{equation}
+    E[N((a,b])] = \int_a^b \lambda(t) \, dt.
+\end{equation}
+
+In the particular case where the intensity function is constant, i.e., $\lambda(t)=\lambda$, the intensity measure reduces to
+
+\begin{equation}
+    \Lambda((a,b]) = \lambda(b-a).
+\end{equation}
+
+\textcolor{brown}{
+The intensity function can be thought of as analogous to a probability density function (PDF). However, unlike a PDF, the intensity function does not necessarily integrate to one. Its integral over a given region gives the expected number of points in that region rather than a probability.}
+
+If $0 < \Lambda(A) < \infty$, we can normalize the intensity function over $A$ to obtain a PDF:
+
+\begin{equation}
+    f(s) = \frac{\lambda(s)}{\Lambda(A)}, 
+    \qquad s \in A.
+\end{equation}
+
+This follows from the fact that
+
+\begin{equation}
+    \int_A f(s) \, ds
+    = \frac{1}{\Lambda(A)}
+    \int_A \lambda(s) \, ds = 1.
+\end{equation}
+
+It is worth noting that the definitions of the intensity measure and intensity function do not require the point process to be a Poisson point process.
+
+\subsection{Poisson point processes}
+
+\subsection{Likelihood of a Poisson point process}
+
+\subsection{Point process representation of extremes}
+
+\subsection{Likelihood in terms of the GEV parameters}
+
+\subsection{Nonstationary extreme value models}
+
+\subsection{Illustration through simulation}
