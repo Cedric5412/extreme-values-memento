@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex master-document"] 1797732468.23718 "master-document.aux" "master-document.bbl" "master-document" 1797732469.85969 0
+["bibtex master-document"] 1797736014.60687 "master-document.aux" "master-document.bbl" "master-document" 1797736019.64757 0
   "./myabbrvnat.bst" 1777633702 26533 7cd1593bd1791d9e510cf97338bfdb6a ""
   "./references.bib" 1797732467.94234 1676 83d73ad78e0d1968ab5b6ce35ae3d8c8 ""
-  "master-document.aux" 1797732469.63336 5561 56c1fdf3fb11a7fd21c24d284929d35b "pdflatex"
+  "master-document.aux" 1797736019.40277 6215 2ca4d537ae588dabe1ada7653b23766b "pdflatex"
   (generated)
   "master-document.bbl"
   "master-document.blg"
   (rewritten before read)
-["pdflatex"] 1797732468.28814 "/home/cpizina/Fall_2026/GEV/Notes/master-document.tex" "master-document.pdf" "master-document" 1797732469.86002 0
+["pdflatex"] 1797736018.09026 "/home/cpizina/Fall_2026/GEV/Notes/master-document.tex" "master-document.pdf" "master-document" 1797736019.64794 0
   "/etc/texmf/web2c/texmf.cnf" 1777641713.23486 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/cpizina/Fall_2026/GEV/Notes/master-document.tex" 1797542571.73812 11013 59ff3b15c485d6bec7a809f7243ab620 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -226,16 +226,17 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1777642246.07181 165012 f177baa1c39a3ebd62c3096a43521a0d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1777642279 6831125 a15253c1de87734d3d1c9ca80e0a6380 ""
+  "Plots/GEV_quantiles.pdf" 1797735513.19192 19468 142f358207062adbbe2492ea7f721378 ""
   "Plots/GP_parameter_estimates.pdf" 1797622210.80563 5878 50191617016497d447d80185182f7a19 ""
   "Plots/GP_return_levels_simulation.pdf" 1797622211.68265 5939 657e914c0ddd4d92e5aeb847bbecf5ca ""
   "aimsessay.cls" 1785916778.79182 3720 2186aa100a30a54779770638fb9733d2 ""
-  "chapter1.tex" 1797700575.64028 21108 7816fbeba37ec123f9430924b5dd78f7 ""
+  "chapter1.tex" 1797736017.78474 21949 bd8448c2935a2e68da6a4629a6a2bbe7 ""
   "images/ictp_head_logo.png" 1777633702 39062 2542233c89ce338e6dfd3d3b13f4a279 ""
-  "master-document.aux" 1797732469.63336 5561 56c1fdf3fb11a7fd21c24d284929d35b "pdflatex"
-  "master-document.bbl" 1797732468.27834 602 be6c8370cc4d202dd25a7feea91443b0 "bibtex master-document"
-  "master-document.out" 1797732469.63436 945 b76d5d67ffda2f939f7de04c6c0234b9 "pdflatex"
+  "master-document.aux" 1797736019.40277 6215 2ca4d537ae588dabe1ada7653b23766b "pdflatex"
+  "master-document.bbl" 1797736014.64969 602 be6c8370cc4d202dd25a7feea91443b0 "bibtex master-document"
+  "master-document.out" 1797736019.40477 945 6abe69096afc8d4cd8a93720607b3cfb "pdflatex"
   "master-document.tex" 1797542571.73812 11013 59ff3b15c485d6bec7a809f7243ab620 ""
-  "master-document.toc" 1797732469.63436 1781 71df53ebb007c16d893cfdbceff1c630 "pdflatex"
+  "master-document.toc" 1797736019.40477 1878 5cad209cf76d7c28a57c81deeaed4976 "pdflatex"
   (generated)
   "master-document.aux"
   "master-document.log"

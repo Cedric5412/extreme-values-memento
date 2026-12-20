@@ -31,7 +31,30 @@ The quantile function of the GEV distribution is used to determine the return le
     \end{cases} \label{Eq:quantileGEV}
 \end{equation}
 
-For example, if the GEV distribution is fitted to annual maxima setting $p = 1/T$ gives the $T$-year return level. This corresponds to a level that has a probability of $1/T$ of being exceeded by the annual maximum in any given year, under stationarity.
+For example, if the GEV distribution is fitted to annual maxima setting $p = 1/T$ gives the $T$-year return level. This corresponds to a level that has a probability of $p = 1/T$ of being exceeded by the annual maximum in any given year, under stationarity. 
+
+If we define $y_p = - \log(1-p)$, then th quantile function can be written as
+
+\begin{equation}
+    F^{-1}(1-p; \mu, \sigma, \gamma) = 
+    \begin{cases}
+        \mu + \dfrac{\sigma}{\gamma} \left\{y_p^{-\gamma} - 1\right\}, & \text{for } \gamma \neq 0, \\
+        \mu - \sigma \log y_p, & \text{for } \gamma = 0.\\ 
+    \end{cases} \label{Eq:quantileGEV_yp}
+\end{equation}
+
+The return level plot is obtained by plotting the quantile function against $-\log y_p$ as illustrated in \ref{fig:return_lev_plot}. 
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{GEV_quantiles.pdf}
+    \caption{Return level plots of the GEV distribution with $\gamma = -0.2$ (Weibull), $\gamma = 0$ (Gumbel) and $\gamma = 0.2$ (Frechet).}
+    \label{fig:return_lev_plot}
+\end{figure}
+
+\subsection{Inference for Return Levels}
+
+
 
 \section{Statistical properties of climate variables}
 Several studies have found evidence that the distributions of hydrological variables, such as rainfall and streamflow, are heavy tailed (at a given location). The way people obtained this evidence is by fitting the GEV distributions to the data, obtaining the estimate of the shape parameter $\gamma$ testing whether it is different from zero ($H_0$: $\gamma = 0$), using the LRT. \textcolor{brown}{Given the relationship between rainfall and runoff, the extent to which that heavy tail of streamflow is inherited from rainfall is an interesting open question.} 

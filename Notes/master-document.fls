@@ -389,12 +389,16 @@ INPUT /usr/share/texmf/tex/latex/lm/ts1lmss.fd
 INPUT /usr/share/texmf/tex/latex/lm/ts1lmss.fd
 INPUT /usr/share/texmf/tex/latex/lm/ts1lmss.fd
 INPUT /usr/share/texmf/fonts/tfm/public/lm/ts1-lmss10.tfm
+INPUT ./Plots/GEV_quantiles.pdf
+INPUT ./Plots/GEV_quantiles.pdf
+INPUT ./Plots/GEV_quantiles.pdf
+INPUT ./Plots/GEV_quantiles.pdf
+INPUT /usr/share/texmf/fonts/tfm/public/lm/ec-lmssbx10.tfm
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc
-INPUT /usr/share/texmf/fonts/tfm/public/lm/ec-lmssbx10.tfm
 INPUT ./Plots/GP_parameter_estimates.pdf
 INPUT ./Plots/GP_parameter_estimates.pdf
 INPUT ./Plots/GP_parameter_estimates.pdf
