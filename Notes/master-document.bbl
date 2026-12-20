@@ -1,133 +1,14 @@
-\begin{thebibliography}{21}
+\begin{thebibliography}{1}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem[Abid et~al.(2021)Abid, Kucharski, Molteni, Kang, Tompkins, and Almazroui]{Paper1}
-Abid, M.~A., Kucharski, F., Molteni, F., Kang, I.-S., Tompkins, A.~M., and Almazroui, M.
-\newblock Separating the indian and pacific ocean impacts on the euro-atlantic response to enso and its transition from early to late winter.
-\newblock \emph{Journal of Climate}, 34\penalty0 (4):\penalty0 1531 -- 1548, 2021.
-\newblock URL \url{https://doi.org/10.1175/JCLI-D-20-0075.1}.
-
-\bibitem[Abid et~al.(2023)Abid, Kucharski, Molteni, and Almazroui]{Abid2023}
-Abid, M.~A., Kucharski, F., Molteni, F., and Almazroui, M.
-\newblock Predictability of indian ocean precipitation and its north atlantic teleconnections during early winter.
-\newblock \emph{npj Climate and Atmospheric Science}, 6\penalty0 (1):\penalty0 17, 2023.
-\newblock URL \url{https://doi.org/10.1038/s41612-023-00328-z}.
-
-\bibitem[Ambaum et~al.(2001)Ambaum, Hoskins, and Stephenson]{AO_or_NAO}
-Ambaum, M. H.~P., Hoskins, B.~J., and Stephenson, D.~B.
-\newblock Arctic oscillation or north atlantic oscillation?
-\newblock \emph{Journal of Climate}, 14\penalty0 (16):\penalty0 3495 -- 3507, 2001.
-\newblock URL \url{https://10.1175/1520-0442(2001)014<3495:AOONAO>2.0.CO;2}.
-
-\bibitem[Baldwin(2000)]{baldwin2000arctic}
-Baldwin, M.
-\newblock The arctic oscillation and its role in stratosphere-troposphere coupling.
-\newblock \emph{SPARC newsletter}, 14:\penalty0 10--14, 2000.
-
-\bibitem[Charney and Stern(1962)]{Jet_stability}
-Charney, J.~G. and Stern, M.~E.
-\newblock On the stability of internal baroclinic jets in a rotating atmosphere.
-\newblock \emph{Journal of Atmospheric Sciences}, 19\penalty0 (2):\penalty0 159 -- 172, 1962.
-\newblock URL \url{https://doi.org/10.1175/1520-0469(1962)019<0159:OTSOIB>2.0.CO;2}.
-
-\bibitem[Chowdhury et~al.(2026)Chowdhury, Kucharski, and Abid]{Nazimur}
-Chowdhury, N.~R., Kucharski, F., and Abid, M.~A.
-\newblock Early winter underestimated indian ocean teleconnections to the northern extra-tropics in seasonal forecast models.
-\newblock Manuscript submitted for publication, 2026.
-
-\bibitem[Gillett et~al.(2022)Gillett, Hendon, Arblaster, Lin, and Fuchs]{Gillet_2022}
-Gillett, Z.~E., Hendon, H.~H., Arblaster, J.~M., Lin, H., and Fuchs, D.
-\newblock On the dynamics of indian ocean teleconnections into the southern hemisphere during austral winter.
-\newblock \emph{Journal of the Atmospheric Sciences}, 79\penalty0 (9):\penalty0 2453 -- 2469, 2022.
-\newblock URL \url{https://doi.org/10.1175/JAS-D-21-0206.1}.
-
-\bibitem[Harzallah and Sadourny(1995)]{EOF_ref}
-Harzallah, A. and Sadourny, R.
-\newblock Internal versus sst-forced atmospheric variability as simulated by an atmospheric general circulation model.
-\newblock \emph{Journal of Climate}, 8\penalty0 (3):\penalty0 474 -- 495, 1995.
-\newblock URL \url{https://doi.org/10.1175/1520-0442(1995)008%3C0474:IVSFAV%3E2.0.CO;2}.
-
-\bibitem[Hersbach et~al.(2020)Hersbach, Bell, Berrisford, Hirahara, Horányi, Muñoz~Sabater, Nicolas, Peubey, Radu, Schepers, Simmons, Soci, Abdalla, Abellan, Balsamo, Bechtold, Biavati, Bidlot, Bonavita, and Thépaut]{ERA5_reanalysis}
-Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horányi, A., Muñoz~Sabater, J., Nicolas, J., Peubey, C., Radu, R., Schepers, D., Simmons, A., Soci, C., Abdalla, S., Abellan, X., Balsamo, G., Bechtold, P., Biavati, G., Bidlot, J., Bonavita, M., and Thépaut, J.-N.
-\newblock The era5 global reanalysis.
-\newblock \emph{Quarterly Journal of the Royal Meteorological Society}, 146, 06 2020.
-\newblock URL \url{https://doi.org/10.1002/qj.3803}.
-
-\bibitem[Hoskins and Ambrizzi(1993)]{Rossby_waves}
-Hoskins, B.~J. and Ambrizzi, T.
-\newblock Rossby wave propagation on a realistic longitudinally varying flow.
-\newblock \emph{Journal of Atmospheric Sciences}, 50\penalty0 (12):\penalty0 1661 -- 1671, 1993.
-\newblock URL \url{https://doi.org/10.1175/1520-0469(1993)050%3C1661:RWPOAR%3E2.0.CO;2}.
-
-\bibitem[Johnson et~al.(2019)Johnson, Stockdale, Ferranti, Balmaseda, Molteni, Magnusson, Tietsche, Decremer, Weisheimer, Balsamo, Keeley, Mogensen, Zuo, and Monge-Sanz]{SEAS5}
-Johnson, S.~J., Stockdale, T.~N., Ferranti, L., Balmaseda, M.~A., Molteni, F., Magnusson, L., Tietsche, S., Decremer, D., Weisheimer, A., Balsamo, G., Keeley, S. P.~E., Mogensen, K., Zuo, H., and Monge-Sanz, B.~M.
-\newblock Seas5: the new ecmwf seasonal forecast system.
-\newblock \emph{Geoscientific Model Development}, 12\penalty0 (3):\penalty0 1087--1117, 2019.
-\newblock URL \url{https://10.5194/gmd-12-1087-2019}.
-
-\bibitem[Kim et~al.(2018)Kim, Son, and Kug]{Kim2018}
-Kim, S., Son, H.-Y., and Kug, J.-S.
-\newblock Relative roles of equatorial central pacific and western north pacific precipitation anomalies in enso teleconnection over the north pacific.
-\newblock \emph{Climate Dynamics}, 51\penalty0 (11):\penalty0 4345--4355, 12 2018.
-\newblock ISSN 1432-0894.
-\newblock URL \url{https://doi.org/10.1007/s00382-017-3779-6}.
-
-\bibitem[Li et~al.(2015)Li, Li, Jin, and Zhao]{InterhemisphericRW}
-Li, Y., Li, J., Jin, F.~F., and Zhao, S.
-\newblock Interhemispheric propagation of stationary rossby waves in a horizontally nonuniform background flow.
-\newblock \emph{Journal of the Atmospheric Sciences}, 72\penalty0 (8):\penalty0 3233 -- 3256, 2015.
-\newblock URL \url{https://doi.org/10.1175/JAS-D-14-0239.1}.
-
-\bibitem[Ma et~al.(2022)Ma, Chen, Chen, Garfinkel, Ding, Song, Li, Tang, Huangfu, Gong, and Zhao]{Tianjiao}
-Ma, T., Chen, W., Chen, S., Garfinkel, C.~I., Ding, S., Song, L., Li, Z., Tang, Y., Huangfu, J., Gong, H., and Zhao, W.
-\newblock Different enso teleconnections over east asia in early and late winter: Role of precipitation anomalies in the tropical indian ocean and far western pacific.
-\newblock \emph{Journal of Climate}, 35\penalty0 (24):\penalty0 7919 -- 7935, 2022.
-\newblock URL \url{https://doi.org/10.1175/JCLI-D-21-0805.1}.
-
-\bibitem[Molteni and Brookshaw(2024)]{IOD_challenge}
-Molteni, F. and Brookshaw, A.
-\newblock Indian ocean teleconnections to the northern extra-tropics, 12/2024 2024.
-\newblock URL \url{https://doi.org/10.21957/b7694fe435}.
-
-\bibitem[Raganato et~al.(2025)Raganato, Abid, and Kucharski]{Ragnato2024}
-Raganato, A., Abid, M.~A., and Kucharski, F.
-\newblock The combined link of the indian ocean dipole and enso with the north atlantic–european circulation during early boreal winter in reanalysis and the ecmwf seas5 hindcast.
-\newblock \emph{Journal of Climate}, 38\penalty0 (2):\penalty0 445 -- 460, 2025.
-\newblock URL \url{https://doi.org/10.1175/JCLI-D-23-0703.1}.
-
-\bibitem[Saji et~al.(1999)Saji, Goswami, Vinayachandran, and Yamagata]{Saji1999_IOD}
-Saji, N.~H., Goswami, B.~N., Vinayachandran, P.~N., and Yamagata, T.
-\newblock A dipole mode in the tropical indian ocean.
-\newblock \emph{Nature}, 401\penalty0 (6751):\penalty0 360--363, Sept. 1999.
-\newblock ISSN 1476-4687.
-\newblock URL \url{https://doi.org/10.1038/43854}.
-
-\bibitem[Takaya and Nakamura(1997)]{WAF_Takaya}
-Takaya, K. and Nakamura, H.
-\newblock A formulation of a wave-activity flux for stationary rossby waves on a zonally varying basic flow.
-\newblock \emph{Geophysical Research Letters}, 24\penalty0 (23):\penalty0 2985--2988, 1997.
-\newblock URL \url{https://doi.org/10.1029/97GL03094}.
-
-\bibitem[Thompson and Wallace(1998)]{AO}
-Thompson, D. W.~J. and Wallace, J.~M.
-\newblock The arctic oscillation signature in the wintertime geopotential height and temperature fields.
-\newblock \emph{Geophysical Research Letters}, 25\penalty0 (9):\penalty0 1297--1300, 1998.
-\newblock URL \url{https://doi.org/10.1029/98GL00950}.
-
-\bibitem[Watanabe and Jin(2003)]{LBM_ENSO}
-Watanabe, M. and Jin, F.-F.
-\newblock A moist linear baroclinic model: Coupled dynamical–convective response to el niño.
-\newblock \emph{Journal of Climate}, 16\penalty0 (8):\penalty0 1121 -- 1139, 2003.
-\newblock URL \url{https://doi.org/10.1175/1520-0442(2003)16%3C1121:AMLBMC%3E2.0.CO;2}.
-
-\bibitem[Watanabe and Kimoto(2000)]{LBM}
-Watanabe, M. and Kimoto, M.
-\newblock Atmosphere-ocean thermal coupling in the north atlantic: A positive feedback.
-\newblock \emph{Quarterly Journal of the Royal Meteorological Society}, 126\penalty0 (570):\penalty0 3343--3369, 2000.
-\newblock URL \url{https://doi.org/10.1002/qj.49712657017}.
+\bibitem[Katz et~al.(2002)Katz, Parlange, and Naveau]{katz2002statistics}
+Katz, R.~W., Parlange, M.~B., and Naveau, P.
+\newblock Statistics of extremes in hydrology.
+\newblock \emph{Advances in water resources}, 25\penalty0 (8-12):\penalty0 1287--1304, 2002.
+\newblock URL \url{https://doi.org/10.1016/S0309-1708(02)00056-8}.
 
 \end{thebibliography}

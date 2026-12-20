@@ -16,4 +16,4 @@
 \contentsline {subsection}{\numberline {1.4.6}Likelihood in terms of the GEV parameters}{10}{subsection.1.4.6}%
 \contentsline {subsection}{\numberline {1.4.7}Nonstationary extreme value models}{10}{subsection.1.4.7}%
 \contentsline {subsection}{\numberline {1.4.8}Illustration through simulation}{10}{subsection.1.4.8}%
-\contentsline {chapter}{References}{12}{chapter*.4}%
+\contentsline {chapter}{References}{11}{chapter*.4}%
