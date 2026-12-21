@@ -52,9 +52,142 @@ The return level plot is obtained by plotting the quantile function against $-\l
     \label{fig:return_lev_plot}
 \end{figure}
 
-\subsection{Inference for Return Levels}
+\subsection{Parameter estimation and inference}
+Let Let $Z_1, Z_2, \ldots, Z_m$ be the block maxima of a series of iid random variables that we are interested in studying the extremes. Then 
 
+\begin{equation}
+    Z_i \sim GEV(\mu, \sigma, \gamma)
+\end{equation}
 
+For the case where $\gamma \neq 0$, the likelihood fucntion is therefore given by 
+\begin{equation}
+   L(\mu, \sigma, \gamma) = \prod_{i = 1}^{m} f(z_i; \mu, \sigma, \gamma) \quad, \label{eq:likelihoodGEV}
+\end{equation}
+
+where $f$ is the pdf associated with \eqref{Eq:cdfGEV}. Eq \eqref{eq:likelihoodGEV} yields a log-likelihood 
+
+\begin{equation}
+    l(\mu, \sigma, \gamma) = -m\log\sigma - (1 + 1/\gamma) \sum_{i=1}^{m}\log\left[ 1 + \gamma \left(\dfrac{z_i - \mu}{\sigma} \right)\right] - \sum_{i=1}^{m} \left[1 + \gamma \left(\dfrac{z_i - \mu}{\sigma}\right)\right]^{-1/\gamma} \quad,\label{eq: loglikGEV}
+\end{equation}
+
+provided that $1 + \gamma (z_i - \mu)/\sigma > 0$ for $i=1, \cdots, m$.
+
+Maximaizing the log-likelihood in Eq \eqref{eq: loglikGEV} with respsect to the parameter vector $(\mu, \sigma, \gamma)$ results in the MLE estimates with respect to the GEV family. There is no analytical solution in general, and therefore they needed to be estimated numerically. 
+
+Using MLE estimates of $(\mu, \sigma, \gamma)$, we can obtain the MLE estimates of the return level, denoted $\hat z_p$, as 
+
+\begin{equation}
+    \widehat z_p = 
+    \begin{cases}
+        \hat \mu - \dfrac{\hat \sigma}{\hat \gamma} (1 - y_p^{-\hat\gamma} ), & \text{for } \hat\gamma \neq 0, \\
+        \hat\mu - \hat\sigma \log y_p, & \text{for } \hat\gamma = 0,\\ 
+    \end{cases} \label{Eq:MLE_returnlev}
+\end{equation}
+where $y_p = -\log(1-p)$. 
+
+Since $\widehat{z}_p$ is a nonlinear function of the estimated GEV parameters, obtaining its variance directly is not straightforward. However, we can approximate its variance using the delta method.
+
+Let
+
+\begin{equation}
+    \boldsymbol{\theta} =
+    \begin{pmatrix}
+        \mu \\ \sigma \\ \gamma
+    \end{pmatrix},
+    \qquad
+    \widehat{\boldsymbol{\theta}} =
+    \begin{pmatrix}
+        \widehat{\mu} \\
+        \widehat{\sigma} \\
+        \widehat{\gamma}
+    \end{pmatrix}.
+\end{equation}
+
+We can express the return level as a function of the 
+parameter vector, i.e.,
+
+\begin{equation}
+    z_p = g(\boldsymbol{\theta}), \qquad
+    \widehat{z}_p = g(\widehat{\boldsymbol{\theta}}).
+\end{equation}
+
+Using a first-order Taylor expansion of $g(\widehat{\boldsymbol{\theta}})$ around the true parameter vector $\boldsymbol{\theta}$, we obtain
+
+\begin{equation}
+    g(\widehat{\boldsymbol{\theta}})
+    \approx g(\boldsymbol{\theta})
+    + \nabla g(\boldsymbol{\theta})^\top
+    (\widehat{\boldsymbol{\theta}}-\boldsymbol{\theta}).
+\end{equation}
+
+Therefore,
+
+\begin{equation}
+    \widehat{z}_p-z_p
+    \approx \nabla g(\boldsymbol{\theta})^\top
+    (\widehat{\boldsymbol{\theta}}-\boldsymbol{\theta}).
+\end{equation}
+
+Taking the variance on both sides, and using the fact that $\boldsymbol{\theta}$ and $z_p$ are constants, we have
+
+\begin{align*}
+    \operatorname{Var}(\widehat{z}_p)
+    &\approx \operatorname{Var}\left[
+    \nabla g(\boldsymbol{\theta})^\top
+    (\widehat{\boldsymbol{\theta}}-\boldsymbol{\theta})
+    \right] \\
+    &= \nabla g(\boldsymbol{\theta})^\top
+    \operatorname{Cov}(\widehat{\boldsymbol{\theta}})
+    \nabla g(\boldsymbol{\theta}).
+\end{align*}
+
+Hence, the approximate variance of the estimated return 
+level is given by
+
+\begin{equation}
+    \operatorname{Var}(\widehat{z}_p)
+    \approx \nabla g(\boldsymbol{\theta})^\top
+    V
+    \nabla g(\boldsymbol{\theta})
+    \label{Eq:var_return_level}
+\end{equation}
+
+where $V$ is the covariance matrix of the maximum likelihood estimators of the GEV parameters:
+
+\begin{equation}
+    V =
+    \begin{pmatrix}
+        \operatorname{Var}(\widehat{\mu}) &
+        \operatorname{Cov}(\widehat{\mu},\widehat{\sigma}) &
+        \operatorname{Cov}(\widehat{\mu},\widehat{\gamma}) \\
+        \operatorname{Cov}(\widehat{\sigma},\widehat{\mu}) &
+        \operatorname{Var}(\widehat{\sigma}) &
+        \operatorname{Cov}(\widehat{\sigma},\widehat{\gamma}) \\
+        \operatorname{Cov}(\widehat{\gamma},\widehat{\mu}) &
+        \operatorname{Cov}(\widehat{\gamma},\widehat{\sigma}) &
+        \operatorname{Var}(\widehat{\gamma})
+    \end{pmatrix}.
+\end{equation}
+
+The gradient of the return level function with respect to the GEV parameters is given by
+
+\begin{equation}
+    \nabla g(\boldsymbol{\theta}) =
+    \begin{pmatrix}
+        \dfrac{\partial z_p}{\partial \mu} \\[8pt]
+        \dfrac{\partial z_p}{\partial \sigma} \\[8pt]
+        \dfrac{\partial z_p}{\partial \gamma}
+    \end{pmatrix}.
+\end{equation}
+
+Since the true parameters are unknown, in practice we evaluate the gradient at the maximum likelihood estimates and replace $V$ with its estimate $\widehat{V}$. Thus,
+
+\begin{equation}
+    \widehat{\operatorname{Var}}(\widehat{z}_p)
+    = \nabla g(\widehat{\boldsymbol{\theta}})^\top
+    \widehat{V}
+    \nabla g(\widehat{\boldsymbol{\theta}}).
+\end{equation}
 
 \section{Statistical properties of climate variables}
 Several studies have found evidence that the distributions of hydrological variables, such as rainfall and streamflow, are heavy tailed (at a given location). The way people obtained this evidence is by fitting the GEV distributions to the data, obtaining the estimate of the shape parameter $\gamma$ testing whether it is different from zero ($H_0$: $\gamma = 0$), using the LRT. \textcolor{brown}{Given the relationship between rainfall and runoff, the extent to which that heavy tail of streamflow is inherited from rainfall is an interesting open question.} 

@@ -399,6 +399,16 @@ INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc
 INPUT /usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc
+INPUT /usr/share/texmf/fonts/tfm/public/lm/rm-lmbx10.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/rm-lmbx8.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/rm-lmbx6.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/lmmib10.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/lmmib10.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/lmmib7.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/lmbsy10.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/lmbsy10.tfm
+INPUT /usr/share/texmf/fonts/tfm/public/lm/lmbsy7.tfm
+INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/latex-fonts/lasyb10.tfm
 INPUT ./Plots/GP_parameter_estimates.pdf
 INPUT ./Plots/GP_parameter_estimates.pdf
 INPUT ./Plots/GP_parameter_estimates.pdf
@@ -418,6 +428,7 @@ INPUT /usr/share/texmf/fonts/type1/public/lm/lmex10.pfb
 INPUT /usr/share/texmf/fonts/type1/public/lm/lmmi10.pfb
 INPUT /usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb
 INPUT /usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb
+INPUT /usr/share/texmf/fonts/type1/public/lm/lmmib10.pfb
 INPUT /usr/share/texmf/fonts/type1/public/lm/lmr10.pfb
 INPUT /usr/share/texmf/fonts/type1/public/lm/lmr6.pfb
 INPUT /usr/share/texmf/fonts/type1/public/lm/lmr8.pfb
